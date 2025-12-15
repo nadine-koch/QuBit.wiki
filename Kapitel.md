@@ -106,25 +106,25 @@ Damit das Kapitel automatisch durch levelLock.js geschützt ist, müssen folgend
 
    > Beispiel für das Hinzufügen von Kapitel 4 mit 3 Quizfragen
     Code vorher:
-
-    `const chapters = [`
-        `{ key: "chapter0", questions: 2 },`
-        `{ key: "chapter1", questions: 5 },`
-        `{ key: "chapter2", questions: 5 },`
-        `{ key: "chapter3", questions: 4 }`
-    `];`
-
+```js
+    const chapters = [
+        { key: "chapter0", questions: 2 },
+        { key: "chapter1", questions: 5 },
+        { key: "chapter2", questions: 5 },
+        { key: "chapter3", questions: 4 }
+    ];
+```
 
      Code hinterher (in Zeile 5 wurde ein Komma am Ende hinzugefügt! In Zeile 6 wurde der neue Key und Questions definiert!):
-
-    `const chapters = [`
-        `{ key: "chapter0", questions: 2 },`
-        `{ key: "chapter1", questions: 5 },`
-        `{ key: "chapter2", questions: 5 },`
-        `{ key: "chapter3", questions: 4 },`
-        `{ key: "chapter4", questions: 3}`
-     `];`
-
+```js
+    const chapters = [
+        { key: "chapter0", questions: 2 },
+        { key: "chapter1", questions: 5 },
+        { key: "chapter2", questions: 5 },
+        { key: "chapter3", questions: 4 },
+        { key: "chapter4", questions: 3}
+     ];
+```
 3. Auf der neu erstellten HTML Seite muss guardAccess("", "", 0); angepasst werden.  
    Schreibe bei guardAccess("<vorheriges Kapitel>", "<aktuelles Kapitel>", <Anzahl der benötigten XP, standard ist 100>);  
    Beispiel für das Hinzufügen von Kapitel 5: guardAccess("chapter4", "chapter5", 100);
