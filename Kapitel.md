@@ -142,7 +142,7 @@ Damit das Kapitel automatisch durch levelLock.js geschützt ist, müssen folgend
 
 Kapitelinhalte können im entsprechenden Kapitel unter /chapters/* angepasst werden.
 
-Wenn Bilder hinzugefügt / entfernt werden, dann muss service-worker.js angepasst werden. Siehe dazu → Service Worker 
+Wenn Bilder hinzugefügt / entfernt werden, dann muss service-worker.js angepasst werden. Siehe dazu → [Service Worker](https://github.com/nadine-koch/QuBit/wiki/Service-Worker)
 
 Für das entfernen / hinzufügen von Quizzes müssen folgende Schritte durchlaufen werden.
 1. Auf der HTML Seite des Kapitels müssen die Metadaten angepasst werden.
