@@ -1,5 +1,3 @@
-# Quiz Fragen anpassen
-
 In der HTML-Datei des entsprechenden Chapters muss die Stelle gesucht werden, an der das Quiz eingefügt ist.
 
 -> Das Quiz sieht im HTML beispielsweise wie folgt aus:
