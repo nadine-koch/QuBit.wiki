@@ -145,15 +145,15 @@ Wenn Bilder hinzugefügt / entfernt werden, dann muss service-worker.js angepass
 
 Für das entfernen / hinzufügen von Quizzes müssen folgende Schritte durchlaufen werden.
 1. Auf der HTML Seite des Kapitels müssen die Metadaten angepasst werden.
-   Passe dazu im Body Tag (e.g. <body data-key="chapter<Zahl>" data-questionsnumber="<Zahl>">) die Zahl hinter data-questionsnumber so an, dass sie die                  Anzahl der Quizfragen widerspiegelt. 
+   Passe dazu im Body Tag (e.g. `<body data-key="chapter<Zahl>" data-questionsnumber="<Zahl>">`) die Zahl hinter data-questionsnumber so an, dass sie die                  Anzahl der Quizfragen widerspiegelt. 
 2. Öffne die Datei overallProgressBar.js (/js/overallProgressBar.js) und suche dort den Abschnitt, in dem alle Kapitel eingetragen sind:
-
+```js
     const chapters = [
         { key: "chapter0", questions: 2 },
         { key: "chapter1", questions: 5 },
         { key: "chapter2", questions: 5 },
         { key: "chapter3", questions: 4 }
     ];
-
+```
     Dort musst du bei dem Kapitel, das du bearbeitet hast, den Wert hinter questions: anpassen, damit er der neuen Anzahl an Quizfragen entspricht.
     Achte darauf, dass der key dem data-key des HTML-Body entspricht (siehe vorherigen Schritt), damit die Fortschrittsanzeige korrekt funktioniert
