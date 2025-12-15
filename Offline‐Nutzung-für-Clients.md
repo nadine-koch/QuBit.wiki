@@ -15,7 +15,7 @@ Der Senden-Button ist im folgenden Bild rot umrandet.
 <img
   src="https://github.com/user-attachments/assets/9def0502-146e-4cfc-8a67-9bb06d03d457"
   alt="Safari – Senden-Button"
-  style="max-width: 420px; width: 100%; height: auto; display: block; margin: 1.5rem auto;"
+  style="max-width: 420px; width: 60%; height: auto; display: block; margin: 1.5rem auto;"
 />
 
 Klicke auf **„Zum Home-Bildschirm“**.
