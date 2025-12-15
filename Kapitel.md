@@ -132,10 +132,10 @@ Damit das Kapitel automatisch durch levelLock.js geschützt ist, müssen folgend
 
 4. Auf der neu erstellten HTML Seite müssen die Metadaten die die HTML beschreiben angepasst werden.  
    Im body (sehr weit oben in der HTML Datei) steht folgendes:  
-   <body data-key="<Kapitel Key>", data-questionsnumber="<Anzahl der Quizfragen>">  
+   `<body data-key="<Kapitel Key>", data-questionsnumber="<Anzahl der Quizfragen>">`  
    Ersetze die Werte <Kapitel Name> durch den Kapitel Key (den Key haben wir in Schritt 2 angelegt → er steht in overallProgressBar.js in dem neuen Eintrag hinter key:) und <Anzahl der Quizfragen> durch die Anzahl der Quizzes im Kapitel.  
    Beispiel für das Hinzufügen von Kapitel 5 auf dem bspw. 3 Quizzes sind:  
-   <body data-key="chapter5" data-questionsnumber="3">
+   `<body data-key="chapter5" data-questionsnumber="3">`
 
 ## Kapitelinhalt anpassen
 
@@ -155,5 +155,6 @@ Für das entfernen / hinzufügen von Quizzes müssen folgende Schritte durchlauf
         { key: "chapter3", questions: 4 }
     ];
 ```
+
     Dort musst du bei dem Kapitel, das du bearbeitet hast, den Wert hinter questions: anpassen, damit er der neuen Anzahl an Quizfragen entspricht.
     Achte darauf, dass der key dem data-key des HTML-Body entspricht (siehe vorherigen Schritt), damit die Fortschrittsanzeige korrekt funktioniert
