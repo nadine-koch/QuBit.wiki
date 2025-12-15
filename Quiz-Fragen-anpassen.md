@@ -1,4 +1,4 @@
-# Quiz Fragen anpassen
+****# Quiz Fragen anpassen
 
 In der HTML-Datei des entsprechenden Chapters muss die Stelle gesucht werden, an der das Quiz eingefügt ist.
 
@@ -24,7 +24,7 @@ In der HTML-Datei des entsprechenden Chapters muss die Stelle gesucht werden, an
   </div>
 </div>
 ```
-Tipp: Suche in der HTML-Datei bspw. nach SELECT, dann werden alle Stellen mit Quiz Abfragen markiert.
+Tipp: Suche in der HTML-Datei bspw. nach **SELECT**, dann werden alle Stellen mit Quiz Abfragen markiert.
 
 1. Passe den Text zwischen den _<option>_-Tags an.
 2. **Wichtig: Dieser Schritt ist nötig, wenn die richtige Antwortmöglichkeit angepasst wurde!**
