@@ -1,4 +1,4 @@
-****# Quiz Fragen anpassen
+# Quiz Fragen anpassen
 
 In der HTML-Datei des entsprechenden Chapters muss die Stelle gesucht werden, an der das Quiz eingefügt ist.
 
@@ -58,11 +58,11 @@ Quizfragen sind wie im folgenden Codeabschnitt in das HTML eingebettet.
 </div>
 ```
 
-1. In dem <p>-Tag kann eine Nachricht verfasst werden, die in der Sprechblase von Prof. Qubitnik angezeigt wird.
-2. Die id im <select>-Tag muss unbedingt auf einen beliebigen Text (der noch nicht als id verwendet wird) umgeändert werden. 
-3. In den <option>-Tags werden die Fragen beschrieben. (Eine davon sollte richtig sein!)
+1. In dem `<p>`-Tag kann eine Nachricht verfasst werden, die in der Sprechblase von Prof. Qubitnik angezeigt wird.
+2. Die id im `<select>`-Tag muss unbedingt auf einen beliebigen Text (der noch nicht als id verwendet wird) umgeändert werden. 
+3. In den `<option>`-Tags werden die Fragen beschrieben. (Eine davon sollte richtig sein!)
 4. Anschließend wird noch die richtige Antwort festgelegt. Dafür muss in der Datei /js/quizQuestions.js die Methode setupQuiz(); wie folgt verwendet werden:
-  Gehe dazu in der Datei nach ganz unten und füge folgende Zeile ein, ergänze dabei <ID> mit der im Schritt 2 festgelegten ID und <RICHTIGE ANTWORT> mit der richtigen Antwort, die in Schritt 3 im entsprechenden <option>-Tag definiert ist.
+  Gehe dazu in der Datei nach ganz unten und füge folgende Zeile ein, ergänze dabei `<ID>` mit der im Schritt 2 festgelegten ID und <RICHTIGE ANTWORT> mit der richtigen Antwort, die in Schritt 3 im entsprechenden <option>-Tag definiert ist.
 `setupQuiz("<ID>", "<RICHTIGE ANTWORT>");`
 5. Abschließend muss die Gesamtanzahl an Quizfragen in dem aktuellen Kapitel definiert werden.
 Das wird im <body>-Tag des aktuellen Chapter-HTML-Files gemacht.Der Tag sieht beispielsweise wie folgt aus. Bei data-questionsnumber muss die Anzahl der Quizfragen, die in Chapter gesetzt werden, angegeben werden.
