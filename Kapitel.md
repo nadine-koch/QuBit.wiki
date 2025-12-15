@@ -113,8 +113,9 @@ Damit das Kapitel automatisch durch levelLock.js geschützt ist, müssen folgend
         { key: "chapter2", questions: 5 },
         { key: "chapter3", questions: 4 }
     ];
+
 ```
-```markdown
+
      Code hinterher (in Zeile 5 wurde ein Komma am Ende hinzugefügt! In Zeile 6 wurde der neue Key und Questions definiert!):
 
 ```js
