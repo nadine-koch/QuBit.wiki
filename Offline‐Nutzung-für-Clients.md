@@ -8,50 +8,52 @@ Danach sind die Ressourcen für die Applikation vollständig geladen & die App i
 ## Safari
 Klicke auf den Send-Button unten im Browser. Der Send-Button ist im folgenden Bild rot umrandet.
 
-<img width="131" height="284" alt="safari1" src="https://github.com/user-attachments/assets/4facfc02-0f8e-4d83-96a7-8bced9de00b7" />
+<img width="1179" height="2556" alt="safari1" src="https://github.com/user-attachments/assets/9def0502-146e-4cfc-8a67-9bb06d03d457" />
+
 
 Klicke auf "Zum Home-Bildschirm".
 
-<img width="131" height="284" alt="safari2" src="https://github.com/user-attachments/assets/3edf5599-b52f-4334-b3fb-7e27badfbf71" />
+<img width="1179" height="2556" alt="safari2" src="https://github.com/user-attachments/assets/8cad12ff-5776-4018-a6a4-2fa79feb3920" />
 
 Klicke auf "Hinzufügen".
 
-<img width="131" height="284" alt="safari3" src="https://github.com/user-attachments/assets/01ba4c43-2720-44d5-ad82-2fb4a46ed4ca" />
+<img width="1179" height="2556" alt="safari3" src="https://github.com/user-attachments/assets/da259a31-31a3-4145-952f-cebbb95949eb" />
+
  
 ## Chrome 
 Klicke auf die drei Punkte oben rechts.
 
-![chrome1](https://github.com/user-attachments/assets/b8c38dd0-36a7-4254-bcfc-a04f7cdeb6ee)
+![chrome1](https://github.com/user-attachments/assets/e026ad90-5cc8-4167-aa3e-591f65bf5431)
 
 Klicke auf "Zum Startbildschirm hinzufügen".
 
-![chrome2](https://github.com/user-attachments/assets/bd1430f5-4179-442b-a2b5-a35dc2867fba)
+![chrome2](https://github.com/user-attachments/assets/857dbe5f-60e2-4224-9acc-afd0eeec8565)
 
 Klicke auf "Installieren".
 
-![chrome3](https://github.com/user-attachments/assets/d751b970-63a7-42a7-a82b-82875536a58c)
+![chrome3](https://github.com/user-attachments/assets/4e6b3e8d-5793-4faf-9574-d7404c85bf5e)
 
 Klicke auf "Hinzufügen".
 
-![chrome4](https://github.com/user-attachments/assets/80f4faf2-ff84-423b-9d0b-5783f8b9eb23)
+![chrome4](https://github.com/user-attachments/assets/345410b9-7564-46e4-b198-30005a4fe9f2)
 
 # Offline Nutzung für Notebooks und Computer
 ## Chrome
 
 Klicke auf den Install-Button rechts oben im Browser. Der Install-Button ist im folgenden Bild rot umrandet.
 
-<img width="1920" height="1041" alt="desktop_chrome_1" src="https://github.com/user-attachments/assets/54be73f2-cf2a-4e08-ae80-75abf2989a7d" />
+<img width="1920" height="1041" alt="desktop_chrome1" src="https://github.com/user-attachments/assets/ac7bbe1f-e4d2-4015-861a-935ce29ebd54" />
 
 Bestätige die Installation durch klicken auf "Installieren".
 
-<img width="1919" height="1039" alt="desktop_chrome_2" src="https://github.com/user-attachments/assets/96d329dc-2497-4d79-8b4c-6807989b78b2" />
+<img width="1919" height="1039" alt="desktop_chrome2" src="https://github.com/user-attachments/assets/1b866cd9-7ea2-468e-85fa-3f6c735b8028" />
 
 ## Firefox
 
 Klicke auf den Install-Button rechts oben im Browser. Der Install-Button ist im folgenden Bild rot umrandet.
 
-<img width="1920" height="1038" alt="desktop_firefox_1" src="https://github.com/user-attachments/assets/8c3d57f2-f4ed-4d25-9323-3e5fee824165" />
+<img width="1920" height="1038" alt="desktop_firefox1" src="https://github.com/user-attachments/assets/051bf688-8288-423f-a56e-4a591b11fd6b" />
 
 Bestätige die Installation durch klicken auf "Installieren".
 
-<img width="1920" height="1038" alt="desktop_firefox_2" src="https://github.com/user-attachments/assets/78553106-d52d-4fce-bec9-1b4ea98b2828" />
+<img width="1920" height="1038" alt="desktop_firefox2" src="https://github.com/user-attachments/assets/ac4443bd-1b50-4dd3-bb3b-8207ca195591" />
